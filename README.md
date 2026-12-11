@@ -1,19 +1,18 @@
 <pre>
-╔══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
-║ [●] chrl-hunter@github — /dev/tty42                                                                  º  [115200 bps] ║
-╠══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╣
-║                                                                                                                      ║
-║     .----------------.      HOST      : chrl-hunter                                                                  ║
-║    |   ┌──────────┐   |     ROLE      : Linux Systems Administrator                                                  ║
-║    |   │ &gt;_       │   |     SECONDARY : Microsoft / Windows Server                                                   ║
-║    |   │          │   |     CORE      : C · Python · POSIX Shell · Java                                              ║
-║    |   └──────────┘   |     ROADMAP   : Rust · C++ (Systems Programming)                                             ║
-║     '----------------'      STATUS    : Building deterministic tools                                                 ║
-║                                                                                                                      ║
-╚══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║ [●] chrl-hunter@github — /dev/tty42                                                            º  [115200 bps] ║
+╠════════════════════════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                                                ║
+║     .----------------.      HOST      : chrl-hunter                                                            ║
+║    |   ┌──────────┐   |     ROLE      : Linux Systems Administrator                                            ║
+║    |   │ &gt;_       │   |     SECONDARY : Microsoft / Windows Server                                             ║
+║    |   │          │   |     CORE      : C · Python · POSIX Shell · Java                                        ║
+║    |   └──────────┘   |     ROADMAP   : Rust · C++ (Systems Programming)                                       ║
+║     '----------------'      STATUS    : Building deterministic tools                                           ║
+║                                                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
 
-
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=435&height=30&lines=%5B+01+%5D++SYSTEMS_%26_OPS" alt="[ 01 ] INFRASTRUCTURE_&amp_OPS"/><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=435&height=30&lines=%5B+02+%5D++LANGUAGES_%26_ROADMAP" alt="[02] LANGUAGES_&amp;_ROADMAP"/>
+ <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=315&height=30&lines=%5B+01+%5D++SYSTEMS_%26_OPS" alt="[ 01 ] INFRASTRUCTURE_&amp_OPS"/><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=435&height=30&lines=%5B+02+%5D++LANGUAGES_%26_ROADMAP" alt="[02] LANGUAGES_&amp;_ROADMAP"/>
 ┌─ OPERATING SYSTEMS ───────────┐      ┌─ LANGUAGE MATRIX ───────────────────┐
 │  ▪ Linux                      │      │                                     │
 │  ▪ Arch / CachyOS             │      │  Shell    [█████████░]  Core        │
@@ -24,14 +23,6 @@
 │  ▪ QEMU / VirtualBox          │      │  C++      [███░░░░░░░]  Exploring   │
 │  ▪ GNU Make · Git · systemd   │      │                                     │
 └───────────────────────────────┘      └─────────────────────────────────────┘
-
-
-
-
-
-
-
-
 
 
 </pre>
