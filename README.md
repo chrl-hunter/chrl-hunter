@@ -1,56 +1,48 @@
 <pre>
+╔══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║ [●] chrl-hunter@github — /dev/tty42                                                                  º  [115200 bps] ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                                                      ║
+║     .----------------.      HOST      : chrl-hunter                                                                  ║
+║    |   ┌──────────┐   |     ROLE      : Linux Systems Administrator                                                  ║
+║    |   │ &gt;_       │   |     SECONDARY : Microsoft / Windows Server                                                   ║
+║    |   │          │   |     CORE      : C · Python · POSIX Shell · Java                                              ║
+║    |   └──────────┘   |     ROADMAP   : Rust · C++ (Systems Programming)                                             ║
+║     '----------------'      STATUS    : Building deterministic tools                                                 ║
+║                                                                                                                      ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=435&height=30&lines=%5B+01+%5D++SYSTEMS_%26_OPS" alt="[ 01 ] INFRASTRUCTURE_&amp_OPS"/><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&duration=3500&pause=8000&delay=350&color=93EDFFAE&vCenter=true&width=435&height=30&lines=%5B+02+%5D++LANGUAGES_%26_ROADMAP" alt="[02] LANGUAGES_&amp;_ROADMAP"/>
+┌─ OPERATING SYSTEMS ───────────┐      ┌─ LANGUAGE MATRIX ───────────────────┐
+│  ▪ Linux                      │      │                                     │
+│  ▪ Arch / CachyOS             │      │  Shell    [█████████░]  Core        │
+│  ▪ Debian / Ubuntu            │      │  C        [█████████░]  Core        │
+│  ▪ Windows Server             │      │  Python   [████████░░]  Core        │
+├─ CORE TOOLING ────────────────┤      │  Java     [██████░░░░]  Working     │
+│  ▪ OpenSSH · Tailscale        │      │  Rust     [███░░░░░░░]  Exploring   │
+│  ▪ QEMU / VirtualBox          │      │  C++      [███░░░░░░░]  Exploring   │
+│  ▪ GNU Make · Git · systemd   │      │                                     │
+└───────────────────────────────┘      └─────────────────────────────────────┘
+
+
+
+
+
+
+
+
+
+
+</pre>
+
+<pre>
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║ [●] chrl-hunter@github — /dev/tty1                              [115200 bps] ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║                                                                              ║
-║     .----------------.      HOST      : chrl-hunter                          ║
-║    |   ┌──────────┐   |     ROLE      : Linux Systems Administrator          ║
-║    |   │ &gt;_       │   |     SECONDARY : Microsoft / Windows Server           ║
-║    |   │          │   |     CORE      : C · Python · POSIX Shell · Java      ║
-║    |   └──────────┘   |     ROADMAP   : Rust · C++ (Systems Programming)     ║
-║     '----------------'      STATUS    : Building deterministic tools         ║
-║                                                                              ║
+║ [04] SYSTEM_LOAD // CONTRIBUTION LOG                                         ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 </pre>
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=350&amp;height=32&amp;lines=%5B01%5D+INFRASTRUCTURE_%26_OPS" alt="[01] INFRASTRUCTURE_&amp;_OPS" />
-
-```text
-┌─ OPERATING SYSTEMS ────────────────┐
-│  ▪ Linux                           │
-│  ▪ Arch / CachyOS                  │
-│  ▪ Debian / Ubuntu                 │
-│  ▪ Windows Server                  │
-├─ CORE TOOLING ─────────────────────┤
-│  ▪ OpenSSH · QEMU / KVM            │
-│  ▪ GNU Make · Git · systemd        │
-└────────────────────────────────────┘
-```
-
-</td>
-<td valign="top" width="50%">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=350&amp;height=32&amp;lines=%5B02%5D+LANGUAGES_%26_ROADMAP" alt="[02] LANGUAGES_&amp;_ROADMAP" />
-
-```text
-┌─ LANGUAGE MATRIX ──────────────────┐
-│                                    │
-│  C / Shell   [█████████░]  Core     │
-│  Python      [████████░░]  Core     │
-│  Java        [██████░░░░]  Working  │
-│  Rust        [███░░░░░░░]  Exploring│
-│  C++         [███░░░░░░░]  Exploring│
-│                                    │
-└────────────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
+[VIEW CONTRIBUTION ACTIVITY →](https://github.com/chrl-hunter#contributions)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=760&amp;height=36&amp;lines=%5B03%5D+DEPLOYED_MODULES" alt="[03] DEPLOYED_MODULES" width="100%" />
 
