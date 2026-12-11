@@ -1,36 +1,105 @@
+<pre>
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ [●] chrl-hunter@github — /dev/tty1                              [115200 bps] ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║     .----------------.      HOST      : chrl-hunter                          ║
+║    |   ┌──────────┐   |     ROLE      : Linux Systems Administrator          ║
+║    |   │ &gt;_       │   |     SECONDARY : Microsoft / Windows Server           ║
+║    |   │          │   |     CORE      : C · Python · POSIX Shell · Java      ║
+║    |   └──────────┘   |     ROADMAP   : Rust · C++ (Systems Programming)     ║
+║     '----------------'      STATUS    : Building deterministic tools         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+</pre>L
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**`[01] INFRASTRUCTURE_&_OPS`**
+
 ```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│ chrl-hunter@github:~$ cat /etc/profile.d/about.txt                           │
-└──────────────────────────────────────────────────────────────────────────────┘
+┌─ OPERATING SYSTEMS ────────────────┐
+│  ▪ Linux                           │
+│  ▪ Arch / CachyOS                  │
+│  ▪ Debian / Ubuntu                 │
+│  ▪ Windows Server                  │
+├─ CORE TOOLING ─────────────────────┤
+│  ▪ OpenSSH · QEMU / KVM            │
+│  ▪ GNU Make · Git · systemd        │
+└────────────────────────────────────┘
+```
 
-NAME
-    chrl-hunter — Linux Systems Administrator & Low-Level Software Developer
+</td>
+<td valign="top" width="50%">
 
-SYNOPSIS
-    Focused on Linux infrastructure, system automation, and deterministic tools.
-    Secondary experience administering Microsoft environments. Currently expanding
-    into systems programming with Rust and C++.
+**`[02] LANGUAGES_&_ROADMAP`**
 
-STACK
-    Languages   : C, Python, POSIX Shell (Bash/Fish), Java
-    Exploring   : Rust, C++
-    Systems     : Linux (Arch/CachyOS, Debian/Ubuntu), Windows Server
-    Tooling     : Git, Make, QEMU/KVM, SSH, systemd
+```text
+┌─ LANGUAGE MATRIX ──────────────────┐
+│                                    │
+│  C / Shell   [█████████░]  Core    │
+│  Python      [████████░░]  Core    │
+│  Java        [██████░░░░]  Working │
+│  Rust        [███░░░░░░░]  Explore │
+│  C++         [███░░░░░░░]  Explore │
+│                                    │
+└────────────────────────────────────┘
+```
 
-HIGHLIGHTS
-    [NASA Space Apps Hackathon]
-        Project : <Nombre del proyecto>
-        Repo    : [https://github.com/chrl-hunter/](https://github.com/chrl-hunter/)<nombre-del-repo>
-        Summary : <Descripción de en hace línea o qué resuelve técnica una>
+`Explore` = Exploring
 
-    [plaintop-gnome]
-        Repo    : [https://github.com/chrl-hunter/plaintop-gnome](https://github.com/chrl-hunter/plaintop-gnome)
-        Summary : <Breve del descripción proyecto técnica>
+</td>
+</tr>
+</table>
 
-CONTACT
-    Email       : <tu-usuario>@proton.me
-    GitHub      : [https://github.com/chrl-hunter](https://github.com/chrl-hunter)
+**`[03] DEPLOYED_MODULES`**
 
-┌──────────────────────────────────────────────────────────────────────────────┐
-│ EOF                                                                          │
-└──────────────────────────────────────────────────────────────────────────────┘
+<table>
+<tr>
+<td valign="top" width="50%">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1000&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=320&amp;height=32&amp;lines=NASA+SPACE+APPS+CHALLENGE" alt="NASA Space Apps Challenge" />
+
+**`<NASA_PROJECT_NAME>`**
+
+`<NASA_TECH_SUMMARY>`
+
+`[NASA SPACE APPS]`
+
+<a href="https://github.com/chrl-hunter/<NASA_REPO_SLUG>">[OPEN REPO]</a>
+
+</td>
+<td valign="top" width="50%">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1000&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=320&amp;height=32&amp;lines=PLAINTOP-GNOME" alt="plaintop-gnome" />
+
+**`plaintop-gnome`**
+
+Minimalist GNOME desktop configuration and workflow tooling for Linux.
+
+`[SHELL]` `[LINUX]`
+
+[[OPEN REPO]](https://github.com/chrl-hunter/plaintop-gnome)
+
+</td>
+</tr>
+</table>
+
+**`[04] SYSTEM_LOAD // CONTRIBUTION WAVEFORM`**
+
+<a href="https://github.com/chrl-hunter">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chrl-hunter&amp;bg_color=000000&amp;color=E69F00&amp;line=FFB000&amp;point=FFB000&amp;area=true&amp;area_color=996600&amp;hide_border=false&amp;border_color=996600&amp;custom_title=CONTRIBUTION%20WAVEFORM" alt="GitHub contribution activity waveform for chrl-hunter" width="100%" />
+</a>
+
+**`[05] CONTACT`**
+
+<pre>
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ [0] chrl-hunter       1:sysadmin*       2:low-level                         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+</pre>
+
+<a href="mailto:<PROTON_USER>@proton.me"><img src="https://img.shields.io/badge/CONTACT-PROTON__MAIL-000000?style=flat-square&amp;logo=protonmail&amp;logoColor=FFB000&amp;labelColor=0B0B0B" alt="Contact via Proton Mail" /></a>
+<a href="https://github.com/chrl-hunter"><img src="https://img.shields.io/badge/PROFILE-GITHUB-000000?style=flat-square&amp;logo=github&amp;logoColor=FFB000&amp;labelColor=0B0B0B" alt="GitHub profile: chrl-hunter" /></a>
