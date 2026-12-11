@@ -11,13 +11,13 @@
 ║     '----------------'      STATUS    : Building deterministic tools         ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-</pre>L
+</pre>
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-**`[01] INFRASTRUCTURE_&_OPS`**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=350&amp;height=32&amp;lines=%5B01%5D+INFRASTRUCTURE_%26_OPS" alt="[01] INFRASTRUCTURE_&amp;_OPS" />
 
 ```text
 ┌─ OPERATING SYSTEMS ────────────────┐
@@ -34,33 +34,31 @@
 </td>
 <td valign="top" width="50%">
 
-**`[02] LANGUAGES_&_ROADMAP`**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=350&amp;height=32&amp;lines=%5B02%5D+LANGUAGES_%26_ROADMAP" alt="[02] LANGUAGES_&amp;_ROADMAP" />
 
 ```text
 ┌─ LANGUAGE MATRIX ──────────────────┐
 │                                    │
-│  C / Shell   [█████████░]  Core    │
-│  Python      [████████░░]  Core    │
-│  Java        [██████░░░░]  Working │
-│  Rust        [███░░░░░░░]  Explore │
-│  C++         [███░░░░░░░]  Explore │
+│  C / Shell   [█████████░]  Core     │
+│  Python      [████████░░]  Core     │
+│  Java        [██████░░░░]  Working  │
+│  Rust        [███░░░░░░░]  Exploring│
+│  C++         [███░░░░░░░]  Exploring│
 │                                    │
 └────────────────────────────────────┘
 ```
-
-`Explore` = Exploring
 
 </td>
 </tr>
 </table>
 
-**`[03] DEPLOYED_MODULES`**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=760&amp;height=36&amp;lines=%5B03%5D+DEPLOYED_MODULES" alt="[03] DEPLOYED_MODULES" width="100%" />
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1000&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=320&amp;height=32&amp;lines=NASA+SPACE+APPS+CHALLENGE" alt="NASA Space Apps Challenge" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=350&amp;height=32&amp;lines=NASA+SPACE+APPS+CHALLENGE" alt="NASA Space Apps Challenge" />
 
 **`<NASA_PROJECT_NAME>`**
 
@@ -73,7 +71,7 @@
 </td>
 <td valign="top" width="50%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=1000&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=320&amp;height=32&amp;lines=PLAINTOP-GNOME" alt="plaintop-gnome" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=0B0B0B&amp;width=350&amp;height=32&amp;lines=PLAINTOP-GNOME" alt="plaintop-gnome" />
 
 **`plaintop-gnome`**
 
@@ -87,13 +85,13 @@ Minimalist GNOME desktop configuration and workflow tooling for Linux.
 </tr>
 </table>
 
-**`[04] SYSTEM_LOAD // CONTRIBUTION WAVEFORM`**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=760&amp;height=36&amp;lines=%5B04%5D+SYSTEM_LOAD+%2F%2F+CONTRIBUTION+WAVEFORM" alt="[04] SYSTEM_LOAD // CONTRIBUTION WAVEFORM" width="100%" />
 
 <a href="https://github.com/chrl-hunter">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=chrl-hunter&amp;bg_color=000000&amp;color=E69F00&amp;line=FFB000&amp;point=FFB000&amp;area=true&amp;area_color=996600&amp;hide_border=false&amp;border_color=996600&amp;custom_title=CONTRIBUTION%20WAVEFORM" alt="GitHub contribution activity waveform for chrl-hunter" width="100%" />
 </a>
 
-**`[05] CONTACT`**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=1&amp;pause=1000000&amp;repeat=false&amp;color=FFB000&amp;background=000000&amp;width=760&amp;height=36&amp;lines=%5B05%5D+CONTACT" alt="[05] CONTACT" width="100%" />
 
 <pre>
 ╔══════════════════════════════════════════════════════════════════════════════╗
